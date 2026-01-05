@@ -8,21 +8,21 @@ about code quality, modularity, and automating delivery through CI/CD pipelines.
 
 ## 🚀 Skills
 
-- Core Technical Skills: Flutter (Expert), Dart, Java, Kotlin, Swift (Native Bridges), PHP, Laravel.
+- **Core Technical Skills**: Flutter (Expert), Dart, Java, Kotlin, Swift (Native Bridges), PHP, Laravel.
 
-- Architecture & Design: Clean Architecture, Domain-Driven Design (DDD), MVC, Hybrid MVC, Modular Clean Architecture, SOLID Principles, Use Cases & Repositories, Flexible with Multiple Design Patterns.
+- **Architecture & Design**: Clean Architecture, Domain-Driven Design (DDD), MVC, Hybrid MVC, Modular Clean Architecture, SOLID Principles, Use Cases & Repositories, Flexible with Multiple Design Patterns.
 
-- State Management: BLoC/Cubit, Provider, GetX, Riverpod, Flexible with Multiple State Managements.
+- **State Management**: BLoC/Cubit, Provider, GetX, Riverpod, Flexible with Multiple State Managements.
 
-- Testing & Quality: TDD (Unit, Widget, Integration), Unit Testing, Mockito/Mocktail, Flutter DevTools (Profiling & Memory Leak detection).
+- **Testing & Quality**: TDD (Unit, Widget, Integration), Unit Testing, Mockito/Mocktail, Flutter DevTools (Profiling & Memory Leak detection).
 
-- Platforms & Tools: Flutter (Mobile & Web), Native Android (Kotlin & Java), iOS Familiarity, Android Studio, Git, GitHub, Flutter Flavors.
+- **Platforms & Tools**: Flutter (Mobile & Web), Native Android (Kotlin & Java), iOS Familiarity, Android Studio, Git, GitHub, Flutter Flavors.
 
-- DevOps & Cloud: Firebase, Retrofit/Dio, GitHub Actions, CodeMagic, CI/CD Tools Integration.
+- **DevOps & Cloud**: Firebase, Retrofit/Dio, GitHub Actions, CodeMagic, CI/CD Tools Integration.
 
-- Specialized Technical: AI Integration (Voice Parsing/NLP), AI-assisted development (Vibe Coding: Cursor, Windsurf, ChatGPT, Claude), AR Integration (e.g., IKEA App), Google Maps, Navigation, Live Tracking, API and Sockets Integration.
+- **Specialized Technical**: AI Integration (Voice Parsing/NLP), AI-assisted development (Vibe Coding: Cursor, Windsurf, ChatGPT, Claude), AR Integration (e.g., IKEA App), Google Maps, Navigation, Live Tracking, API and Sockets Integration.
 
-- Interpersonal & Management: Problem-Solving Skills, Teamwork, Communication Skills, Flexibility/Adaptability, Work Ethic, Managements.
+- **Interpersonal & Management**: Problem-Solving Skills, Teamwork, Communication Skills, Flexibility/Adaptability, Work Ethic, Managements.
 
 ## 📫 Contact
 
