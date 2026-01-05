@@ -1,12 +1,28 @@
 # Hello, I'm Adham Khaled Abdel Wahab 👋
 
-I'm a senior Flutter developer with over 5 years of professional experience. During this time, I've worked on a variety of mobile applications, honing my skills in both frontend development and backend integration. I thrive in dynamic environments and enjoy collaborating with cross-functional teams to deliver high-quality software solutions.
+Senior Flutter Developer with 5+ years of experience building scalable, high-performance
+mobile applications. Expert in Domain-Driven Design (DDD) and Clean Architecture,
+specializing in decoupling business logic via Use Cases and Repositories. Proven track record in
+TDD, AI integration (Speech-to-Text), and native platform expansion (Kotlin/Swift). Passionate
+about code quality, modularity, and automating delivery through CI/CD pipelines.
 
 ## 🚀 Skills
 
-- **Languages:** Dart, Java, Kotlin, Swift, PHP, C#, C++, Python, JavaScript
-- **Frameworks:** Flutter, Laravel
-- **Tools & Technologies:** Firebase, REST APIs, Git, Android Studio, Xcode, jQuery
+- Core Technical Skills: Flutter (Expert), Dart, Java, Kotlin, Swift (Native Bridges), PHP, Laravel.
+
+- Architecture & Design: Clean Architecture, Domain-Driven Design (DDD), MVC, Hybrid MVC, Modular Clean Architecture, SOLID Principles, Use Cases & Repositories, Flexible with Multiple Design Patterns.
+
+- State Management: BLoC/Cubit, Provider, GetX, Riverpod, Flexible with Multiple State Managements.
+
+- Testing & Quality: TDD (Unit, Widget, Integration), Unit Testing, Mockito/Mocktail, Flutter DevTools (Profiling & Memory Leak detection).
+
+- Platforms & Tools: Flutter (Mobile & Web), Native Android (Kotlin & Java), iOS Familiarity, Android Studio, Git, GitHub, Flutter Flavors.
+
+- DevOps & Cloud: Firebase, Retrofit/Dio, GitHub Actions, CodeMagic, CI/CD Tools Integration.
+
+- Specialized Technical: AI Integration (Voice Parsing/NLP), AI-assisted development (Vibe Coding: Cursor, Windsurf, ChatGPT, Claude), AR Integration (e.g., IKEA App), Google Maps, Navigation, Live Tracking, API and Sockets Integration.
+
+- Interpersonal & Management: Problem-Solving Skills, Teamwork, Communication Skills, Flexibility/Adaptability, Work Ethic, Managements.
 
 ## 📫 Contact
 
