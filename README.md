@@ -1,39 +1,27 @@
-# Hello, I'm Adham Khaled Abdul Wahab 👋
+# Hi, I'm Adham Khaled Abdulwahab 👋
 
-Senior Flutter Developer with 5+ years of experience building scalable, high-performance
-mobile applications. Expert in Domain-Driven Design (DDD) and Clean Architecture,
-specializing in decoupling business logic via Use Cases and Repositories. Proven track record in
-TDD, AI integration (Speech-to-Text), and native platform expansion (Kotlin/Swift). Passionate
-about code quality, modularity, and automating delivery through CI/CD pipelines.
+**Mobile Engineer** with 5+ years of experience building and shipping Flutter apps for iOS and Android, from architecture to store release. I work with Clean Architecture and BLoC, go native with Kotlin and Swift when an app needs it, and use AI coding tools with clear architecture rules and my own review.
 
-## 🚀 Skills
+📍 Giza, Egypt · 🌍 Open to remote (preferred), hybrid or onsite roles · ✅ Available immediately
 
-- **Core Technical Skills**: Flutter (Expert), Dart, Java, Kotlin, Swift (Native Bridges), PHP, Laravel.
+## 🛠 Skills
 
-- **Architecture & Design**: Clean Architecture, Domain-Driven Design (DDD), MVC, Hybrid MVC, Modular Clean Architecture, SOLID Principles, Use Cases & Repositories, Flexible with Multiple Design Patterns.
+- **Mobile:** Flutter, Dart, Kotlin, Java, Swift, Flutter Web
+- **Architecture:** Clean Architecture, SOLID, MVVM / MVC, feature-first structure, use cases and repositories
+- **State management:** BLoC/Cubit, Riverpod, Provider, GetX
+- **Backend & APIs:** REST (Dio / Retrofit), WebSockets, Firebase, Laravel (PHP), Node.js
+- **Quality & delivery:** Unit testing (Mockito / Mocktail), Flutter DevTools, app flavors, CI/CD (GitHub Actions, Codemagic), store releases
+- **AI-assisted development:** Cursor, Windsurf, Claude, ChatGPT; voice-to-text (speech parsing) in a medical app
+- **Also:** HTML/CSS, JavaScript, Python, Google Maps, live tracking
 
-- **State Management**: BLoC/Cubit, Provider, GetX, Riverpod, Flexible with Multiple State Managements.
+## 📱 Selected work
 
-- **Testing & Quality**: TDD (Unit, Widget, Integration), Unit Testing, Mockito/Mocktail, Flutter DevTools (Profiling & Memory Leak detection).
-
-- **Platforms & Tools**: Flutter (Mobile & Web), Native Android (Kotlin & Java), iOS Familiarity, Android Studio, Git, GitHub, Flutter Flavors.
-
-- **DevOps & Cloud**: Firebase, Retrofit/Dio, GitHub Actions, CodeMagic, CI/CD Tools Integration.
-
-- **Specialized Technical**: AI Integration (Voice Parsing/NLP), AI-assisted development (Vibe Coding: Cursor, Windsurf, ChatGPT, Claude), AR Integration (e.g., IKEA App), Google Maps, Navigation, Live Tracking, API and Sockets Integration.
-
-- **Interpersonal & Management**: Problem-Solving Skills, Teamwork, Communication Skills, Flexibility/Adaptability, Work Ethic, Managements.
+Published apps include Umma (social and community), Tomoo (health), Surgibook (medical), Triptic and more. See the full list on my portfolio.
 
 ## 📫 Contact
 
 - **Email:** adhamkhaledali@gmail.com
-- **LinkedIn:** https://www.linkedin.com/in/adham-abdel-wahab-5403381b5/
-- **Website:** https://adham-khaled-abdulwahab.netlify.app/
+- **LinkedIn:** https://www.linkedin.com/in/adham-abdulwahab-5403381b5/
+- **Portfolio:** https://adham-khaled-abdulwahab.adhamkhaledali.workers.dev/
 
-Let's connect and discuss how my experience and skills can contribute to your projects!
-
-
-<!---
-adhamkhaledabdelwahab/adhamkhaledabdelwahab is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+If your team is hiring, I'd be glad to talk.
